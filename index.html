@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="main-title">My Store Products</h1>
+
+    <!-- Search Bar -->
+    <div class="top-section">
+        <input type="text" id="searchInput" placeholder="Search products...">
+
+        <!-- Category Filter -->
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+        </select>
+
+        <!-- Sort Filter -->
+        <select id="sortPrice">
+            <option value="default">Sort By Price</option>
+            <option value="lowToHigh">Low to High</option>
+            <option value="highToLow">High to Low</option>
+        </select>
+    </div>
+
+    <!-- Loading Message -->
+    <p id="loading">Loading...</p>
+
+    <!-- Error Message -->
+    <p id="error"></p>
+
+    <!-- Product Container -->
+    <div id="productContainer"></div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+.main-title{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.top-section{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.top-section input,
+.top-section select{
+    padding: 10px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+#loading,
+#error{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+#error{
+    color: red;
+}
+
+#productContainer{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card{
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    width: 300px;
+    margin: auto;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+}
+
+.card h3{
+    margin-top: 10px;
+    font-size: 18px;
+    color: #222;
+}
+
+.card p{
+    margin-top: 8px;
+    color: #555;
+}
+
+.price{
+    font-size: 20px;
+    color: green;
+    font-weight: bold;
+}
+
+.card button{
+    margin-top: 12px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.card button:hover{
+    opacity: 0.9;
+}
+
+.cart-btn{
+    background-color: green !important;
+}
